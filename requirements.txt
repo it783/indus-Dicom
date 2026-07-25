@@ -1,0 +1,8 @@
+PyQt6==6.7.1
+pydicom==2.4.4
+pyqtgraph==0.13.3
+numpy==1.26.4
+Pillow==10.4.0
+pylibjpeg==2.0.1
+pylibjpeg-libjpeg==2.2.0
+pylibjpeg-openjpeg==2.1.0
